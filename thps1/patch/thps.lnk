@@ -1,0 +1,13 @@
+	org	$800d78a0
+
+text	group
+bss	group	bss
+
+	section	.rdata,text
+	section	.text,text
+	section	.data,text
+	section	.sdata,text
+	section	.sbss,bss
+	section	.bss,bss
+
+	include	"thps_link.obj"

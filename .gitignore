@@ -1,0 +1,11 @@
+# Arquivos do jogo, imagens e executaveis nunca entram (o sync_from_work.py nem copia)
+*.bin
+*.cue
+*.iso
+*.exe
+*.7z
+SLUS_*
+__pycache__/
+*.pyc
+*.log
+*.bak*

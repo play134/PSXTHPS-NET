@@ -1,0 +1,19 @@
+PSXTHPS-NET - Tony Hawk's Pro Skater 1, 2, 3 e 4 (PS1) com link pela internet
+
+Voce precisa do seu proprio CD, versao USA, em .bin/.cue:
+  Tony Hawk's Pro Skater    (SLUS-00860)
+  Tony Hawk's Pro Skater 2  (SLUS-01066)
+  Tony Hawk's Pro Skater 3  (SLUS-01419)
+  Tony Hawk's Pro Skater 4  (SLUS-01485)
+Este pacote nao contem nenhum arquivo dos jogos.
+
+COMO APLICAR
+  1. Arraste o .cue do jogo para cima do PSXTHPS-NET-patcher.exe
+     (ou rode: python PSXTHPS-NET-patcher.py "caminho\do\jogo.cue").
+  2. O patcher descobre qual dos quatro jogos e o seu, confere a versao e aplica o patch.
+  3. O CD com patch e criado numa pasta nova ao lado do original.
+     O CD original nao e alterado.
+
+COMO JOGAR
+  No menu principal: 2 PLAYER -> LINK 2 PLAYERS. Ponte (netbridge), fiacao e emulador:
+  https://github.com/play134/PSXTHPS-NET
